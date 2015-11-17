@@ -12,6 +12,8 @@ simp_le -d ${domain}:/var/www/html \
 
 (example for nginx on Debian)
 
+https://github.com/kuba/simp_le/pull/7 might simplify above process greatly
+
 ## Remote server
 
 ```shell
