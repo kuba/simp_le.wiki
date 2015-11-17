@@ -1,5 +1,3 @@
-#Snippets
-
 ## Importing account from the official letsencrypt client
 
 If you were previously using https://github.com/letsencrypt/letsencrypt, you can easily import existing data:
