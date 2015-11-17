@@ -7,7 +7,7 @@ Welcome to the simp_le wiki!
 If you were previously using https://github.com/letsencrypt/letsencrypt, you can easily import existing data:
 
 ```shell
-export domain="example.com"
+domain="example.com"
 mkdir import
 cd import
 cp /etc/letsencrypt/accounts/*/directory/*/private_key.json account_key.json
