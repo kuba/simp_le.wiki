@@ -12,6 +12,15 @@ simp_le -d ${domain}:/var/www/html \
 
 (example for nginx on Debian)
 
+## Remote server
+
+```shell
+#!/bin/sh
+ssh root@example.com "mkdir -p /var/www/html/.well-known/acme-challenges; \
+  chown $USER /var/www/html/.well-known/acme-challenges"
+sshfs example.com:/var/www/html public_html
+simp_le -d example.com:public_html ...
+```
 ## Importing data from the official letsencrypt client
 
 If you were previously using https://github.com/letsencrypt/letsencrypt, you can easily import existing data:
