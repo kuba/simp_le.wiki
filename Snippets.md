@@ -12,7 +12,7 @@ simp_le -d ${domain}:/var/www/html \
 
 (example for nginx on Debian)
 
-## Importing account from the official letsencrypt client
+## Importing data from the official letsencrypt client
 
 If you were previously using https://github.com/letsencrypt/letsencrypt, you can easily import existing data:
 
@@ -22,9 +22,12 @@ domain="example.com"
 mkdir import
 cd import
 cp /etc/letsencrypt/accounts/*/directory/*/private_key.json account_key.json
+# skip following 2 lines if you want fresh new certs
 cp /etc/letsencrypt/live/${domain?}/*.pem .
 mv privkey.pem key.pem
-simp_le -d ${domain?}:/var/www/html -f key.pem -f cert.pem -f fullchain.pem
+simp_le -d ${domain?}:/var/www/html \
+  --account_key_size 2048 \
+  -f key.pem -f cert.pem -f fullchain.pem
 ```
 
 For some reason [a07bd1f](https://github.com/kuba/simp_le/commit/a07bd1f057b1e7e72ef89311da4790c2f97a5ec8) fails with `-f chain.pem -f fullchain.pem`: 
