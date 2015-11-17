@@ -1,8 +1,23 @@
+## Restart httpd after renewal
+
+Example for nginx on Debian:
+
+```shell
+#!/bin/sh
+domain="example.com"
+cmd="md5sum *.pem"
+prev=$($cmd)
+simp_le -d ${domain}:/var/www/html \
+  -f key.pem -f cert.pem -f fullchain.pem && \
+  [ $prev != $($cmd) ] && service nginx reload || echo "No renewal"
+```
+
 ## Importing account from the official letsencrypt client
 
 If you were previously using https://github.com/letsencrypt/letsencrypt, you can easily import existing data:
 
 ```shell
+#!/bin/sh
 domain="example.com"
 mkdir import
 cd import
