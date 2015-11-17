@@ -1,7 +1,5 @@
 ## Restart httpd after renewal
 
-Example for nginx on Debian:
-
 ```shell
 #!/bin/sh
 domain="example.com"
@@ -11,6 +9,8 @@ simp_le -d ${domain}:/var/www/html \
   -f key.pem -f cert.pem -f fullchain.pem && \
   [ $prev != $($cmd) ] && service nginx reload || echo "No renewal"
 ```
+
+(example for nginx on Debian)
 
 ## Importing account from the official letsencrypt client
 
