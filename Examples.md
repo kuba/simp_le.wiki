@@ -8,7 +8,7 @@ simp_le -d ${domain}:/var/www/html \
   service httpd reload
 ```
 
-Note that `service httpd reload` will only be called if renewal happened, due way `simp_le` sets up its exit codes.
+Note that `service httpd reload` will only be called if renewal happened, due to the way `simp_le` sets up its exit codes.
 
 ## Remote server
 
