@@ -3,16 +3,12 @@
 ```shell
 #!/bin/sh
 domain="example.com"
-cmd="md5sum *.pem"
-prev=$($cmd)
 simp_le -d ${domain}:/var/www/html \
   -f key.pem -f cert.pem -f fullchain.pem && \
-  [ $prev != $($cmd) ] && service nginx reload || echo "No renewal"
+  service httpd reload
 ```
 
-(example for nginx on Debian)
-
-https://github.com/kuba/simp_le/pull/7 might simplify above process greatly
+Note that `service httpd reload` will only be called if renewal happened, due way `simp_le` sets up its exit codes.
 
 ## Remote server
 
