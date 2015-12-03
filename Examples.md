@@ -62,3 +62,11 @@ Traceback (most recent call last):
     assert existing_data == getattr(data, component)
 AssertionError
 ```
+
+## Using staging
+
+If you are not whitelisted and you cannot wait until LE is in public beta (GA), you can test with:
+
+```
+simp_le --server https://acme-staging.api.letsencrypt.org/directory
+```
