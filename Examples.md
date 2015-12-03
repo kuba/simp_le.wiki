@@ -1,3 +1,10 @@
+## Using with popular servers
+
+| server | flags | configuration |
+| ------ | ----- | ------------- |
+| nginx  | `-f key.pem -f fullchain.pem` | `ssl_certificate key.pem`, `ssl_certificate fullchain.pem` |
+| apache | `-f key.pem -f cert.pem -f chain.pem` | `SSLCertificateKeyFile key.pem`, `SSLCertificateFile cert.pem`, `SSLCertificateChainFile chain.pem` |
+
 ## Restart httpd after renewal
 
 ```shell
