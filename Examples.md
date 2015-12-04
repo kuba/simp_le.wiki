@@ -23,8 +23,8 @@ Note that `service httpd reload` will only be called if renewal happened, due to
 
 ```shell
 #!/bin/sh
-ssh root@example.com "mkdir -p /var/www/html/.well-known/acme-challenges; \
-  chown $USER /var/www/html/.well-known/acme-challenges"
+ssh root@example.com "mkdir -p /var/www/html/.well-known/acme-challenge; \
+  chown $USER /var/www/html/.well-known/acme-challenge"
 sshfs example.com:/var/www/html public_html
 simp_le -d example.com:public_html ...
 ```
