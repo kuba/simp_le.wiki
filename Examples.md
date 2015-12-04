@@ -1,3 +1,8 @@
+## Tutorials
+
+- http://blog.philippheckel.com/2015/12/04/lets-encrypt-5-min-guide-to-set-up-cronjob-based-certificate-renewal/
+- https://www.kinetasystems.com/blog/adding-free-ssl-https-to-a-drupal-site-with-simp-le-and-letsencrypt-on-debian-apache2
+
 ## Using with popular servers
 
 | server | flags | configuration |
