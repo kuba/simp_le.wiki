@@ -1,4 +1,4 @@
-You might find more examples in [Links](../Links).
+You might find more examples in [Links](Links).
 
 ## Using with popular servers
 
