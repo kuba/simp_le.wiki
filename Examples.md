@@ -1,6 +1,4 @@
-## Tutorials
-
-- http://blog.philippheckel.com/2015/12/04/lets-encrypt-5-min-guide-to-set-up-cronjob-based-certificate-renewal/
+You might find more examples in [Links](../Links).
 
 ## Using with popular servers
 
