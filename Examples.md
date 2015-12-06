@@ -48,27 +48,10 @@ simp_le -d ${domain?}:/var/www/html \
   -f key.pem -f cert.pem -f fullchain.pem
 ```
 
-For some reason [a07bd1f](https://github.com/kuba/simp_le/commit/a07bd1f057b1e7e72ef89311da4790c2f97a5ec8) fails with `-f chain.pem -f fullchain.pem`: 
+As of 01afa8c64264a7674e51471ea4bf7ce524d8b77e `-f chain.pem -f fullchain.pem` will fail with:
 ```
-(venv)root@le:~/simp_le/import# simp_le -d ${domain?}:/var/www/html -f key.pem -f cert.pem -f fullchain.pem -f chain.pem
-Traceback (most recent call last):
-  File "/root/simp_le/venv/bin/simp_le", line 9, in <module>
-    load_entry_point('simp-le==0.0.0', 'console_scripts', 'simp_le')()
-  File "/root/simp_le/simp_le.py", line 845, in main
-    _main(cli_args)
-  File "/root/simp_le/simp_le.py", line 835, in _main
-    if _valid_existing_data(args.ioplugins, args.vhosts, args.valid_min):
-  File "/root/simp_le/simp_le.py", line 731, in _valid_existing_data
-    existing = _load_existing_data(ioplugins)
-  File "/root/simp_le/simp_le.py", line 721, in _load_existing_data
-    assert existing_data == getattr(data, component)
-AssertionError
-```
-
-## Using staging
-
-If you are not whitelisted and you cannot wait until LE is in public beta (GA), you can test with:
-
-```
-simp_le --server https://acme-staging.api.letsencrypt.org/directory ...
+(venv)root@le:~/simp_le/import# simp_le -d ${domain?}:/var/www/html --account_key_size 2048 -f account_key.json  -f key.pem -f cert.pem -f fullchain.pem -f chain.pem
+Some plugins returned conflicting data for the "chain" component                                                                                                     
+                                                                                                                                                                     
+Debugging tips: -v improves output verbosity. Help is available under --help.                                                                                        
 ```
