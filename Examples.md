@@ -15,7 +15,7 @@ For all files in the server configuration use absolute paths. Do NOT e.g. `cp ke
 #!/bin/sh
 domain="example.com"
 simp_le -d ${domain}:/var/www/html \
-  -f key.pem -f cert.pem -f fullchain.pem && \
+  -f key.pem -f cert.pem -f fullchain.pem ... && \
   service httpd reload
 ```
 
@@ -44,7 +44,7 @@ cp /etc/letsencrypt/accounts/*/directory/*/private_key.json account_key.json
 cp /etc/letsencrypt/live/${domain?}/*.pem .
 mv privkey.pem key.pem
 simp_le -d ${domain?}:/var/www/html \
-  --account_key_size 2048 \
+  --account_key_size 2048 -f account_key.json \
   -f key.pem -f cert.pem -f fullchain.pem
 ```
 
@@ -70,5 +70,5 @@ AssertionError
 If you are not whitelisted and you cannot wait until LE is in public beta (GA), you can test with:
 
 ```
-simp_le --server https://acme-staging.api.letsencrypt.org/directory
+simp_le --server https://acme-staging.api.letsencrypt.org/directory ...
 ```
