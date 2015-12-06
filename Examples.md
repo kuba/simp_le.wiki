@@ -48,10 +48,11 @@ simp_le -d ${domain?}:/var/www/html \
   -f key.pem -f cert.pem -f fullchain.pem
 ```
 
-As of 01afa8c64264a7674e51471ea4bf7ce524d8b77e `-f chain.pem -f fullchain.pem` will fail with:
+As of [01afa8c64264a7674e51471ea4bf7ce524d8b77e](https://github.com/kuba/simp_le/commit/01afa8c64264a7674e51471ea4bf7ce524d8b77e) `-f chain.pem -f fullchain.pem` will fail with:
 ```
-(venv)root@le:~/simp_le/import# simp_le -d ${domain?}:/var/www/html --account_key_size 2048 -f account_key.json  -f key.pem -f cert.pem -f fullchain.pem -f chain.pem
+# simp_le -d ${domain?}:/var/www/html --account_key_size 2048 -f account_key.json  -f key.pem -f cert.pem -f fullchain.pem -f chain.pem
 Some plugins returned conflicting data for the "chain" component                                                                                                     
                                                                                                                                                                      
 Debugging tips: -v improves output verbosity. Help is available under --help.                                                                                        
 ```
+Tracking bug: https://github.com/kuba/simp_le/issues/40
