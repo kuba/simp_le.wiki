@@ -55,4 +55,4 @@ Some plugins returned conflicting data for the "chain" component
                                                                                                                                                                      
 Debugging tips: -v improves output verbosity. Help is available under --help.                                                                                        
 ```
-Tracking bug: https://github.com/kuba/simp_le/issues/40
+Tracking bug: https://github.com/kuba/simp_le/issues/42
