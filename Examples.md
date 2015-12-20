@@ -57,7 +57,9 @@ Debugging tips: -v improves output verbosity. Help is available under --help.
 ```
 Tracking bug: https://github.com/kuba/simp_le/issues/42
 
-## external plugin for full.pem (key, cert, chain)
+## External plugin for full.pem (key, cert, chain)
+
+Copy and paste the following snippet to `$CWD/external.sh`, `chmod +x $CWD/external.sh` and run `simp_le -f account_key.json -f external.sh ...`.
 
 ```shell
 #!/bin/sh
