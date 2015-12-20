@@ -56,3 +56,21 @@ Some plugins returned conflicting data for the "chain" component
 Debugging tips: -v improves output verbosity. Help is available under --help.                                                                                        
 ```
 Tracking bug: https://github.com/kuba/simp_le/issues/42
+
+## external plugin for full.pem (key, cert, chain)
+
+```shell
+#!/bin/sh
+
+case $1 in
+  save)
+    cat - > full.pem
+    ;;
+  load)
+    cat full.pem
+    ;;
+  persisted)
+    echo key cert chain
+    ;;
+esac
+```
