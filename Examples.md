@@ -63,16 +63,9 @@ Copy and paste the following snippet to `$CWD/external.sh`, `chmod +x $CWD/exter
 
 ```shell
 #!/bin/sh
-
 case $1 in
-  save)
-    cat - > full.pem
-    ;;
-  load)
-    cat full.pem
-    ;;
-  persisted)
-    echo key cert chain
-    ;;
+  save) cat - > full.pem;;
+  load) cat full.pem || true;;
+  persisted) echo key cert chain ;;
 esac
 ```
