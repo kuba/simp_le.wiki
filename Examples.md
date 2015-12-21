@@ -66,6 +66,6 @@ Copy and paste the following snippet to `$CWD/external.sh`, `chmod +x $CWD/exter
 case $1 in
   save) cat - > full.pem;;
   load) cat full.pem || true;;
-  persisted) echo key cert chain ;;
+  persisted) echo key cert chain;;
 esac
 ```
