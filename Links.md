@@ -4,4 +4,4 @@
 
 ## Other
 
-- Ansible role: https://github.com/La0/ansible-simp-le/blob/master/roles/ssl/tasks/le_client.yml
+- Ansible role: [L-P.simp_le](https://galaxy.ansible.com/detail#/role/6627) (or [on GitHub](https://github.com/Boaterfly/ansible-role-simp_le))
