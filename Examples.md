@@ -5,7 +5,8 @@ You might find more examples in [Links](Links).
 | server | flags | configuration |
 | ------ | ----- | ------------- |
 | nginx  | `-f key.pem -f fullchain.pem` | `ssl_certificate_key key.pem`, `ssl_certificate fullchain.pem` |
-| apache | `-f key.pem -f cert.pem -f chain.pem` | `SSLCertificateKeyFile key.pem`, `SSLCertificateFile cert.pem`, `SSLCertificateChainFile chain.pem` |
+| apache >= 2.4.8 | `-f key.pem -f fullchain.pem` | `SSLCertificateKeyFile key.pem`, `SSLCertificateFile fullchain.pem` |
+| apache < 2.4.8 | `-f key.pem -f cert.pem -f chain.pem` | `SSLCertificateKeyFile key.pem`, `SSLCertificateFile cert.pem`, `SSLCertificateChainFile chain.pem` |
 
 For all files in the server configuration use absolute paths. Do NOT e.g. `cp key.pem /etc/apache2` - this way you're missing on all renewal features.
 
