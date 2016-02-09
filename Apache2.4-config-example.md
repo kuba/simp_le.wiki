@@ -3,8 +3,8 @@
       ServerAlias www.hostname.tld
       DocumentRoot /home/user/site/
     
-      SSLCertificateFile /etc/ssl/letsencrypt/platform.vlaamswoningfonds.be/fullchain.pem
-      SSLCertificateKeyFile /etc/ssl/letsencrypt/platform.vlaamswoningfonds.be/key.pem
+      SSLCertificateFile /etc/ssl/letsencrypt/hostname.tld/fullchain.pem
+      SSLCertificateKeyFile /etc/ssl/letsencrypt/hostname.tld/key.pem
     
       <Directory /home/user/site>
         Options FollowSymLinks
